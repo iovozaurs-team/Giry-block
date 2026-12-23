@@ -1,0 +1,3 @@
+APK BUILD STATUS: NOT COMPILED IN THIS ENVIRONMENT
+
+The current build environment has JDK 21 but no Android SDK, Android Gradle Plugin cache, or Gradle executable/wrapper. The Android source project is included and is configured for JDK 17+ / Android Gradle Plugin 8.7.3 / compileSdk 35. Build the APK with Android Studio or `gradle assembleDebug` as documented in README.md.

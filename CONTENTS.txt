@@ -1,0 +1,16 @@
+.gitignore
+APK/BUILD_REQUIRED.txt
+BUILD_STATUS.txt
+Desktop/giry.bat
+Desktop/giry.py
+Desktop/requirements.txt
+README.md
+app/build.gradle.kts
+app/src/main/AndroidManifest.xml
+app/src/main/java/com/giry/mobile/AlarmController.kt
+app/src/main/java/com/giry/mobile/EventLogger.kt
+app/src/main/java/com/giry/mobile/LocalCode.kt
+app/src/main/java/com/giry/mobile/MainActivity.kt
+build.gradle.kts
+gradle.properties
+settings.gradle.kts

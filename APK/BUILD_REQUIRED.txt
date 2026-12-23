@@ -1,0 +1,10 @@
+No compiled APK is included in this archive.
+
+Reason: this build environment does not contain the Android SDK or Gradle.
+Open the project root in Android Studio and build the debug APK, or run:
+    gradle assembleDebug
+
+Expected output:
+    app/build/outputs/apk/debug/app-debug.apk
+
+Do not rename a placeholder file to .apk; it would not be installable.
