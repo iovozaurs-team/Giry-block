@@ -1,4 +1,4 @@
-#Giry-Block Beta v0.1.0
+# Giry-Block Beta v0.1.0
 
 Прототип из Android APK-проекта и Python ADB-клиента.
 
